@@ -5,8 +5,7 @@
 
 ## Description
 
-ChronoTask is a small, experimental web app I made to practice HTML, CSS and JavaScript. It has a Pomodoro timer with focus and break modes and a simple to-do list that saves your tasks in the browser using `localStorage`. It runs entirely on the client side, so there's nothing to install.
-
+ChronoTask is a web page with a timer to focus and take breaks, and a list of tasks that stays saved in your browser.
 ---
 
 ## Features
@@ -60,4 +59,4 @@ This project is licensed under the MIT License.
 
 ## Acknowledgments
 
-- Special thanks to **Gemini AI** for guiding me through learning JavaScript, helping write and refine core logic in `script.js`, correcting errors and bugs, and assisting in implementing the synthetic web-audio generator.
+- Special thanks to **Gemini AI** for guiding me through learning JavaScript, helping write and refine the core logic in `script.js`, and correcting errors and bugs.
