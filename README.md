@@ -51,8 +51,8 @@ If something doesn't respond or your tasks don't save, open the browser's develo
 
 ## Version History
 
-- 0.1
-  * Initial Release: Functional Pomodoro timer, task manager with local storage, and synthetic ambient wind generator.
+* 1.0.1
+    * A Pomodoro timer with focus and break modes, and a to-do list that saves your tasks in the browser.
 
 ## License
 
